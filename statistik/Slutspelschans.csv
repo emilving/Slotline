@@ -1,33 +1,33 @@
 ﻿Lag,Lagförkortning,Lag-id,Division,Konferens,Matcher,Poäng,Vinster ordinarie tid,Matcher kvar,Förväntade poäng,Poäng låg (10 %),Poäng hög (90 %),Slutspel,Vinner divisionen,Etta i konferensen,Bästa laget i grundserien,Simuleringar
-Minnesota Wild,MIN,30,Central,Västra,30,44,17,54,112.4,102,123,0.9818,0.3905,0.3613,0.0663,10000
-Colorado Avalanche,COL,21,Central,Västra,27,37,16,57,111.6,101,122,0.973,0.3642,0.3355,0.0595,10000
-Dallas Stars,DAL,25,Central,Västra,27,36,11,57,107.7,97,118,0.9375,0.1843,0.1644,0.0222,10000
-Vegas Golden Knights,VGK,54,Pacific,Västra,29,38,13,55,102.2,91,113,0.9437,0.5318,0.055,0.0039,10000
-Edmonton Oilers,EDM,22,Pacific,Västra,30,42,14,54,99.0,88,110,0.8901,0.3288,0.0301,0.0009,10000
-Utah Mammoth,UTA,68,Central,Västra,30,35,11,54,98.8,88,110,0.6839,0.0289,0.0238,0.0018,10000
-Nashville Predators,NSH,18,Central,Västra,27,34,11,57,96.7,86,108,0.591,0.0199,0.016,0.0009,10000
-St. Louis Blues,STL,19,Central,Västra,28,31,12,56,93.0,82,104,0.4157,0.0076,0.0055,0.0002,10000
-Los Angeles Kings,LAK,26,Pacific,Västra,25,24,7,59,91.8,80,103,0.6491,0.102,0.0044,0.0,10000
-Winnipeg Jets,WPG,52,Central,Västra,30,33,11,54,91.2,80,102,0.3213,0.0045,0.0033,0.0001,10000
-Seattle Kraken,SEA,55,Pacific,Västra,25,26,9,59,84.0,72,95,0.2679,0.0205,0.0007,0.0,10000
-Calgary Flames,CGY,20,Pacific,Västra,29,26,11,55,80.6,70,92,0.1542,0.0091,0.0,0.0,10000
-Chicago Blackhawks,CHI,16,Central,Västra,28,26,9,56,78.9,68,90,0.0326,0.0001,0.0,0.0,10000
-San Jose Sharks,SJS,28,Pacific,Västra,30,26,5,54,78.1,67,89,0.0855,0.0041,0.0,0.0,10000
-Anaheim Ducks,ANA,24,Pacific,Västra,29,26,11,55,76.3,65,87,0.0726,0.0037,0.0,0.0,10000
-Vancouver Canucks,VAN,23,Pacific,Västra,30,14,3,54,54.6,44,65,0.0001,0.0,0.0,0.0,10000
-Carolina Hurricanes,CAR,12,Metropolitan,Östra,27,45,20,57,126.9,117,137,1.0,0.9381,0.8828,0.7727,10000
-Tampa Bay Lightning,TBL,14,Atlantic,Östra,27,36,15,57,109.1,98,119,0.9592,0.5096,0.0455,0.0294,10000
-New Jersey Devils,NJD,1,Metropolitan,Östra,28,40,14,56,108.0,97,119,0.9497,0.0555,0.0441,0.0278,10000
-Boston Bruins,BOS,6,Atlantic,Östra,27,33,12,57,103.4,93,114,0.8567,0.2055,0.0107,0.0059,10000
-Ottawa Senators,OTT,9,Atlantic,Östra,29,39,15,55,101.6,91,112,0.8089,0.1602,0.0095,0.005,10000
-Florida Panthers,FLA,13,Atlantic,Östra,28,35,14,56,96.8,86,108,0.628,0.0633,0.0025,0.0016,10000
-Montréal Canadiens,MTL,8,Atlantic,Östra,29,33,9,55,96.3,85,107,0.5868,0.0488,0.001,0.0005,10000
-New York Rangers,NYR,3,Metropolitan,Östra,27,29,14,57,95.7,85,106,0.6043,0.0032,0.0021,0.0005,10000
-Washington Capitals,WSH,15,Metropolitan,Östra,25,26,11,59,94.6,83,106,0.5417,0.0019,0.0011,0.0004,10000
-New York Islanders,NYI,2,Metropolitan,Östra,27,31,10,57,91.6,81,103,0.3805,0.0012,0.0005,0.0003,10000
-Buffalo Sabres,BUF,7,Atlantic,Östra,27,27,9,57,88.6,77,100,0.259,0.0092,0.0002,0.0001,10000
-Detroit Red Wings,DET,17,Atlantic,Östra,27,23,8,57,85.0,74,96,0.1393,0.0025,0.0,0.0,10000
-Philadelphia Flyers,PHI,4,Metropolitan,Östra,30,26,9,54,82.1,71,93,0.0802,0.0,0.0,0.0,10000
-Columbus Blue Jackets,CBJ,29,Metropolitan,Östra,25,21,5,59,82.1,71,93,0.0858,0.0,0.0,0.0,10000
-Pittsburgh Penguins,PIT,5,Metropolitan,Östra,28,22,5,56,81.3,70,92,0.0749,0.0001,0.0,0.0,10000
-Toronto Maple Leafs,TOR,10,Atlantic,Östra,29,26,10,55,79.6,69,91,0.045,0.0009,0.0,0.0,10000
+Minnesota Wild,MIN,30,Central,Västra,31,46,18,53,113.4,103,123,0.9876,0.4082,0.3749,0.0875,10000
+Colorado Avalanche,COL,21,Central,Västra,28,39,17,56,113.0,102,123,0.9821,0.4058,0.3727,0.0916,10000
+Dallas Stars,DAL,25,Central,Västra,28,36,11,56,106.6,96,117,0.9197,0.1298,0.1138,0.0185,10000
+Vegas Golden Knights,VGK,54,Pacific,Västra,30,40,14,54,103.6,93,114,0.9627,0.562,0.0626,0.0097,10000
+Edmonton Oilers,EDM,22,Pacific,Västra,31,44,15,53,100.2,90,111,0.9271,0.3519,0.0293,0.0042,10000
+Nashville Predators,NSH,18,Central,Västra,28,36,12,56,99.9,89,111,0.7241,0.0327,0.0268,0.0034,10000
+Utah Mammoth,UTA,68,Central,Västra,31,35,11,53,96.7,86,107,0.5904,0.0141,0.0107,0.0014,10000
+St. Louis Blues,STL,19,Central,Västra,28,31,12,56,92.9,82,104,0.4079,0.0065,0.0055,0.0003,10000
+Winnipeg Jets,WPG,52,Central,Västra,30,33,11,54,91.1,80,102,0.3173,0.0028,0.002,0.0,10000
+Los Angeles Kings,LAK,26,Pacific,Västra,26,24,7,58,89.1,78,100,0.5471,0.0523,0.001,0.0001,10000
+Seattle Kraken,SEA,55,Pacific,Västra,26,28,10,58,85.1,74,96,0.3342,0.0233,0.0005,0.0,10000
+Calgary Flames,CGY,20,Pacific,Västra,30,26,11,54,80.1,69,91,0.1477,0.0057,0.0001,0.0,10000
+Anaheim Ducks,ANA,24,Pacific,Västra,29,26,11,55,76.2,65,87,0.0764,0.0026,0.0,0.0,10000
+San Jose Sharks,SJS,28,Pacific,Västra,31,26,5,53,76.0,65,87,0.0638,0.0022,0.0,0.0,10000
+Chicago Blackhawks,CHI,16,Central,Västra,29,26,9,55,75.4,65,86,0.0118,0.0001,0.0001,0.0,10000
+Vancouver Canucks,VAN,23,Pacific,Västra,30,14,3,54,54.7,44,65,0.0001,0.0,0.0,0.0,10000
+Carolina Hurricanes,CAR,12,Metropolitan,Östra,28,45,20,56,125.3,115,135,1.0,0.9075,0.8394,0.6928,10000
+New Jersey Devils,NJD,1,Metropolitan,Östra,29,42,15,55,109.2,98,120,0.9619,0.0845,0.0666,0.0414,10000
+Tampa Bay Lightning,TBL,14,Atlantic,Östra,27,36,15,57,109.1,99,119,0.9587,0.5263,0.0604,0.0345,10000
+Boston Bruins,BOS,6,Atlantic,Östra,27,33,12,57,103.2,92,114,0.8525,0.2103,0.0151,0.0073,10000
+Ottawa Senators,OTT,9,Atlantic,Östra,30,39,15,54,100.1,90,111,0.77,0.1228,0.0073,0.0036,10000
+Florida Panthers,FLA,13,Atlantic,Östra,29,37,15,55,97.5,87,108,0.6606,0.0737,0.0037,0.0013,10000
+New York Rangers,NYR,3,Metropolitan,Östra,28,31,15,56,97.0,86,108,0.661,0.0045,0.0028,0.0006,10000
+Montréal Canadiens,MTL,8,Atlantic,Östra,29,33,9,55,96.3,86,107,0.5821,0.0522,0.0026,0.0008,10000
+Washington Capitals,WSH,15,Metropolitan,Östra,26,26,11,58,93.1,82,104,0.4767,0.0021,0.001,0.0004,10000
+New York Islanders,NYI,2,Metropolitan,Östra,28,33,11,56,91.9,81,103,0.3985,0.0014,0.0007,0.0004,10000
+Buffalo Sabres,BUF,7,Atlantic,Östra,28,29,10,56,89.8,79,101,0.2981,0.0131,0.0004,0.0002,10000
+Detroit Red Wings,DET,17,Atlantic,Östra,28,23,8,56,83.5,73,95,0.106,0.0011,0.0,0.0,10000
+Columbus Blue Jackets,CBJ,29,Metropolitan,Östra,26,23,6,58,83.0,72,94,0.1037,0.0,0.0,0.0,10000
+Philadelphia Flyers,PHI,4,Metropolitan,Östra,31,26,9,53,81.6,71,92,0.066,0.0,0.0,0.0,10000
+Pittsburgh Penguins,PIT,5,Metropolitan,Östra,28,22,5,56,81.1,70,92,0.0698,0.0,0.0,0.0,10000
+Toronto Maple Leafs,TOR,10,Atlantic,Östra,30,26,10,54,78.7,68,89,0.0344,0.0005,0.0,0.0,10000
